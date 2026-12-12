@@ -1,0 +1,40 @@
+/* =====================================================================
+   SMALL FIXES + POLISH
+   =====================================================================
+   Small layout corrections and accessibility touches (focus outlines, scroll containment, etc.) that needed to come after everything else.
+
+   This file is part of the Windows-98 visual theme. If you're not
+   comfortable with CSS, it's best to leave this file alone — the
+   look of the site lives here, split across css/01 through css/08
+   purely so each piece is smaller and easier to find.
+   ===================================================================== */
+/* ===== FINAL HARDENING ===== */
+html,body{overscroll-behavior:none}
+button,a,input{touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:1px dotted currentColor;outline-offset:-3px}
+.window-body{min-width:0}
+.window.media-window .window-body{position:relative}
+.wmp9{min-width:0;min-height:0}
+.wmp9-main,.wmp9-content,.wmp9-list{min-width:0;min-height:0}
+.wmp9 .track{contain:layout paint}
+.wmp9 .track>span:last-child{justify-self:end;color:#8fa7bb}
+.wmp9 .track.active>span:last-child,.wmp9 .track:hover>span:last-child{color:#fff}
+.wmp9-controls button{flex:0 0 auto}
+.wmp9-controls [data-mute]{min-width:44px}
+.wmp9-controls [data-count]{overflow:hidden;text-overflow:ellipsis;max-width:150px}
+@media(max-width:700px){
+  .wmp9-controls{justify-content:flex-start}
+  .wmp9-controls [data-mute]{min-width:36px}
+  .wmp9-controls [data-count]{max-width:110px}
+  .wmp9-list{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+}
+@media(max-width:430px){
+  .wmp9-controls{gap:2px}
+  .wmp9-controls [data-mute]{min-width:31px}
+  .wmp9-controls [data-count]{max-width:80px}
+}
+
+/* Keep decorative scrollable areas from moving the desktop shell. */
+.viewer{overscroll-behavior:contain}
+.files,.tree,.notes-list,.note-paper,.network-page,.contact-page,.support-page{overscroll-behavior:contain}
+

@@ -1,0 +1,31 @@
+/* =====================================================================
+   MOBILE / SMALL SCREEN FIXES
+   =====================================================================
+   Extra fixes specifically for the Media Player on small phone screens. Loaded last so these mobile corrections always win on small screens.
+
+   This file is part of the Windows-98 visual theme. If you're not
+   comfortable with CSS, it's best to leave this file alone — the
+   look of the site lives here, split across css/01 through css/08
+   purely so each piece is smaller and easier to find.
+   ===================================================================== */
+/* ===== MOBILE WMP LAYOUT FIX ===== */
+@media(max-width:700px){
+  .window.media-window .window-body{overflow:hidden!important}
+  .window.media-window{overflow:hidden!important}
+  .window.media-window .wmp9{display:grid!important;height:100%!important;min-height:0!important;overflow:hidden!important;grid-template-rows:28px 108px minmax(0,1fr) 34px 57px 30px!important}
+  .window.media-window .wmp9-main{display:block!important;height:100%!important;min-height:0!important;overflow:hidden!important}
+  .window.media-window .wmp9-content{display:grid!important;height:100%!important;min-height:0!important;min-width:0!important;overflow:hidden!important;grid-template-rows:30px minmax(0,1fr)!important}
+  .window.media-window .wmp9-list-head{display:grid!important;min-height:30px!important}
+  .window.media-window .wmp9-list{display:block!important;height:100%!important;min-height:0!important;max-height:none!important;overflow-y:auto!important;overflow-x:hidden!important;-webkit-overflow-scrolling:touch!important;background:rgba(7,5,9,.88)!important}
+  .window.media-window .wmp9 .track{display:grid!important;visibility:visible!important;height:38px!important;min-height:38px!important;width:100%!important;box-sizing:border-box!important;color:#e0d8e3!important;background:rgba(19,13,23,.72)!important}
+  .window.media-window .wmp9 .track>span{visibility:visible!important}
+  .window.media-window .wmp9 .track:hover,.window.media-window .wmp9 .track.active{background:linear-gradient(90deg,#315f93,#23466d)!important;color:#fff!important}
+  .window.media-window .wmp9-seek{min-width:0!important}
+  .window.media-window .wmp9-controls{min-width:0!important;overflow:hidden!important}
+}
+@media(max-width:430px){
+  .window.media-window .wmp9{grid-template-rows:28px 108px minmax(0,1fr) 34px 57px 30px!important}
+  .window.media-window .wmp9-top{grid-template-columns:96px minmax(0,1fr) 44px!important}
+}
+
+.wall{display:flex;flex-wrap:wrap;align-content:flex-start;gap:3px;padding:8px;overflow:auto;background:#000;flex:1;min-height:0}.wall-item{padding:0;border:0;background:none;cursor:pointer;line-height:0;flex:0 0 auto}.wall-item img{display:block;image-rendering:pixelated}.wall-item:hover img,.wall-item:focus-visible img{outline:1px solid #fff;outline-offset:1px}

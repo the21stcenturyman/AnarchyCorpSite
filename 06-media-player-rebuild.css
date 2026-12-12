@@ -1,0 +1,46 @@
+/* =====================================================================
+   MEDIA PLAYER REBUILD (current look)
+   =====================================================================
+   The current, final layout/skin for the Media Player window (the one actually in use). Loaded after 05 so it wins for the player specifically.
+
+   This file is part of the Windows-98 visual theme. If you're not
+   comfortable with CSS, it's best to leave this file alone — the
+   look of the site lives here, split across css/01 through css/08
+   purely so each piece is smaller and easier to find.
+   ===================================================================== */
+/* ===== BLACKBOX 02 // WMP REBUILD ===== */
+.window.media-window .window-body{overflow:hidden!important;padding:0!important}
+.window.media-window{width:min(980px,92vw);height:min(690px,82vh);min-width:620px}
+.wmp9{height:100%;width:100%;display:grid;grid-template-rows:26px 132px minmax(0,1fr) 34px 58px 28px;overflow:hidden;background:#08060a;color:#e9edf1;font-family:Tahoma,"MS Sans Serif",sans-serif}
+.wmp9-main{min-height:0;height:auto;overflow:hidden;display:grid;grid-template-columns:190px minmax(0,1fr)}
+.wmp9-sidebar{min-height:0;overflow:hidden}
+.wmp9-content{min-width:0;min-height:0;overflow:hidden;display:grid;grid-template-rows:31px minmax(0,1fr)}
+.wmp9-list{min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable;background:rgba(7,5,9,.82)}
+.wmp9-list::-webkit-scrollbar{width:14px}.wmp9-list::-webkit-scrollbar-track{background:#17131b}.wmp9-list::-webkit-scrollbar-thumb{background:#666;border:2px solid #17131b}.wmp9-list{scrollbar-color:#666 #17131b;scrollbar-width:auto}
+.wmp9 .track{min-height:36px;height:36px;align-items:center}
+.wmp9-controls{min-width:0;overflow:hidden;white-space:nowrap}
+.wmp9-error{min-height:28px;max-height:48px;overflow:auto}
+.wmp9-menu{min-width:0}.wmp9-menu-spacer{flex:1}.wmp9-menu small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.media-window .status{display:flex;align-items:center;justify-content:space-between}
+@media(max-width:700px){
+ .window.media-window{left:2px!important;top:2px!important;width:calc(100% - 4px)!important;height:calc(100% - 46px)!important;min-width:0}
+ .wmp9{grid-template-rows:26px 112px minmax(0,1fr) 34px 62px 34px}
+ .wmp9-top{grid-template-columns:112px minmax(0,1fr) 58px}
+ .wmp9-main{grid-template-columns:0 minmax(0,1fr)}
+ .wmp9-sidebar{display:none}
+ .wmp9-content{grid-template-rows:30px minmax(0,1fr)}
+ .wmp9 .track{height:38px;min-height:38px;padding:8px 10px}
+ .wmp9-controls{gap:3px;padding:5px 4px;overflow:hidden}
+ .wmp9-controls button{min-width:31px;height:42px;padding:0 3px}
+ .wmp9-controls .wmp9-play{min-width:40px}
+ .wmp9-controls label{display:none}
+ .wmp9-controls span:last-child{font-size:8px}
+}
+@media(max-width:430px){
+ .wmp9-top{grid-template-columns:96px minmax(0,1fr) 44px}
+ .wmp9-now em,.wmp9-host{display:none}
+ .wmp9-viz{display:none}
+ .wmp9-controls span:last-child{display:none}
+ .wmp9-controls button{min-width:29px;font-size:8px}
+}
+

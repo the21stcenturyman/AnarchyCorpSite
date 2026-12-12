@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ANARCHY CORP</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="ANARCHY CORP">
+<meta property="og:url" content="https://anarchycorp.site/">
+<meta property="og:image" content="https://anarchycorp.site/media/random/things/acIntro.gif">
+<meta property="og:image:type" content="image/gif">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ANARCHY CORP">
+<meta name="twitter:image" content="https://anarchycorp.site/media/random/things/acIntro.gif">
+<link rel="icon" href="https://anarchycorp.site/media/random/things/ACLOGO.png">
+
+<!-- Speeds up media loading on slow connections: tells the browser
+     early to open a connection to the media host before it's needed. -->
+<link rel="preconnect" href="https://anarchycorp.site" crossorigin>
+<link rel="dns-prefetch" href="https://anarchycorp.site">
+
+<!-- Look/theme CSS, loaded in this exact order (do not reorder). -->
+<link rel="stylesheet" href="css/01-base-win98.css">
+<link rel="stylesheet" href="css/02-size-pass.css">
+<link rel="stylesheet" href="css/03-dark-theme.css">
+<link rel="stylesheet" href="css/04-media-player-skin.css">
+<link rel="stylesheet" href="css/05-final-dark-pass.css">
+<link rel="stylesheet" href="css/06-media-player-rebuild.css">
+<link rel="stylesheet" href="css/07-polish-and-fixes.css">
+<link rel="stylesheet" href="css/08-mobile.css">
+</head>
+<body class="desktop">
+<div class="wallpaper">
+<div class="desktop-glow"></div>
+<div class="desktop-noise"></div>
+<div class="icons" id="icons">
+<button class="icon" data-app="computer"><img class="ico-img" src="https://anarchycorp.site/media/random/things/computer.png" alt="" loading="lazy"><label>My Computer</label></button>
+<button class="icon" data-app="about"><img class="ico-img" src="https://anarchycorp.site/media/random/things/wing.png" alt="" loading="lazy"><label>about.exe</label></button>
+<button class="icon" data-app="media"><img class="ico-img" src="https://anarchycorp.site/media/random/things/cd_audio_cd_a-3.png" alt="" loading="lazy"><label>Media Player.exe</label></button>
+<button class="icon" data-app="recycle"><img class="ico-img" src="https://anarchycorp.site/media/random/things/recycle_bin_empty-0.png" alt="" loading="lazy"><label>Recycle Bin</label></button>
+<button class="icon" data-app="network"><img class="ico-img" src="https://anarchycorp.site/media/random/things/internet.png" alt="" loading="lazy"><label>Network</label></button>
+</div>
+<div id="windows"></div>
+<div class="context-note" id="contextNote">double-click to open // touch devices: tap</div>
+<div class="taskbar">
+<button class="start" id="startBtn"><img class="task-logo" src="https://anarchycorp.site/media/random/things/ACLOGO.png" alt="" loading="lazy"> <span>Start</span></button>
+<div class="task-apps">
+<button class="task-btn" data-app="contact"><span class="task-full">ANARCHY CORP CONTACT</span><span class="task-short">CONTACT</span></button>
+<button class="task-btn" data-app="support"><span class="task-full">Financial support</span><span class="task-short">SUPPORT</span></button>
+</div>
+<div class="tray"><span class="tray-light"></span><span id="clock">--:--</span></div>
+</div>
+</div>
+
+<!-- CONTENT — the only files you should need to edit to add/remove/change stuff. -->
+<script src="content/links.js"></script>
+<script src="content/media-art.js"></script>
+<script src="content/media-photos.js"></script>
+<script src="content/media-gifs.js"></script>
+<script src="content/media-video.js"></script>
+<script src="content/media-songs.js"></script>
+<script src="content/media-stuff.js"></script>
+<script src="content/media-blinkies.js"></script>
+<script src="content/media-stamps.js"></script>
+<script src="content/media-things.js"></script>
+<script src="content/media-index.js"></script>
+<script src="content/notes.js"></script>
+
+<!-- CODE — the "engine" that runs the desktop. core.js must load first,
+     boot.js must load last. You shouldn't need to edit these. -->
+<script src="js/core.js"></script>
+<script src="js/app-notes.js"></script>
+<script src="js/app-computer.js"></script>
+<script src="js/app-media-player.js"></script>
+<script src="js/app-recycle.js"></script>
+<script src="js/app-network.js"></script>
+<script src="js/app-contact-support.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>
